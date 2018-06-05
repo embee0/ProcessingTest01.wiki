@@ -1,1 +1,1 @@
-Es hat funktioniert! 
+Es hat funktioniert! Und nun zurück zur [Startseite](Home).
